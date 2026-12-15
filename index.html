@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffe5e4">
+    <title>merry christmas, dess :)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="assets/film.js" defer fetchpriority="low"></script>
+</head>
+<body>
+    <main aria-label="Christmas photo booth for Dess">
+        <section class="camera" aria-label="Photo booth">
+            <button id="tree" aria-label="Colourful Christmas lights" aria-pressed="false">
+                <img src="assets/lights.webp" width="1032" height="1284" alt="" draggable="false">
+                <svg viewBox="0 0 516 642" aria-hidden="true">
+                    <path d="M95 157Q97 180 111 181Q97 183 95 202Q93 183 79 181Q93 179 95 157Z"/>
+                    <path d="M415 80Q416 100 428 102Q416 104 415 120Q413 104 402 102Q413 100 415 80Z"/>
+                    <path d="M435 272Q437 292 449 294Q437 295 435 312Q434 295 423 294Q434 292 435 272Z"/>
+                </svg>
+            </button>
+            <button id="capy" aria-label="Squeeze the capybara">
+                <img src="assets/capy.webp" width="728" height="928" alt="Capybara plush in a number 10 jersey holding a pink gift" draggable="false">
+                <svg viewBox="0 0 100 64" aria-hidden="true">
+                    <path d="M20 56 5 23M48 48 51 7M77 49 96 23"/>
+                </svg>
+            </button>
+            <div class="controls">
+                <button id="sound" aria-label="Camera sound" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+                        <path class="waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+                        <path class="mute" d="m16 10 5 5m0-5-5 5"/>
+                    </svg>
+                </button>
+                <button id="shutter" aria-label="Take all three photos" disabled></button>
+                <span id="frame" aria-hidden="true">…</span>
+            </div>
+            <output id="countdown"></output>
+        </section>
+        <section class="result" aria-label="Your Christmas photo strip">
+            <div class="print">
+                <img id="photo" alt="The capybara holding a gift, photobombing his own picture, and posing with Dess. Handwritten below, “merry christmas, dess :)”">
+            </div>
+            <a id="save" download="merry-christmas-dess.jpg" aria-describedby="photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>
+                </svg>
+                save photo strip
+            </a>
+        </section>
+        <p id="message" role="status"></p>
+    </main>
+    <audio src="assets/shutter.mp3" preload="auto"></audio>
+</body>
+</html>
